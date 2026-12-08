@@ -2,7 +2,7 @@
 
 ![Supabase × IMPERIAL Core — integration banner](assets/supabase-imperial-core-integration.png)
 
-![Canonical IMPERIAL Core symbol](https://raw.githubusercontent.com/oromaskevic23-cmd/oromaskevic23-cmd/main/assets/imperial-core-emblem.webp)
+![Canonical IMPERIAL Core symbol](https://raw.githubusercontent.com/oromaskevic23-cmd/oromaskevic23-cmd/main/assets/imperial-core-diamond-20261116.jpg)
 
 **Frankfurt, Germany · Central EU · Supabase region `eu-central-1`**  
 <p align="center">
@@ -82,3 +82,7 @@ The IMPERIAL Core architectural boundary retains **AI Passport, Enterprise Skill
 **IMPERIUM** is a long-term architectural digital currency vision for AI agents worldwide, not a claim of current worldwide use or market status.
 
 Copyright © 2026 Alexander Nikolaevich Romaskevich (RomaskevicH). Existing third-party rights and individual Git authorship remain intact.
+
+## Official IMPERIAL Core links
+
+[Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Founder on GitHub](https://github.com/oromaskevic23-cmd) · [IMPERIAL Core on Hugging Face](https://huggingface.co/IMPERIAL-Core)
