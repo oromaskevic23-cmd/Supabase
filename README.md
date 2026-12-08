@@ -1,8 +1,6 @@
 # IMPERIAL Core — Supabase Enterprise Infrastructure
 
-![Supabase × IMPERIAL Core — integration banner](assets/supabase-imperial-core-integration.png)
-
-![Canonical IMPERIAL Core symbol](https://raw.githubusercontent.com/oromaskevic23-cmd/oromaskevic23-cmd/main/assets/imperial-core-diamond-20261116.jpg)
+<img src="https://raw.githubusercontent.com/oromaskevic23-cmd/oromaskevic23-cmd/main/assets/imperial-core-diamond-20261116.jpg" alt="IMPERIAL Core — approved blue diamond" width="260" />
 
 **Frankfurt, Germany · Central EU · Supabase region `eu-central-1`**  
 <p align="center">
